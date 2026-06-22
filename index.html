@@ -1,0 +1,88 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="robots" content="noindex" />
+        <title>Font Test</title>
+
+        <style>
+            body {
+                margin: 40px;
+                line-height: 1.6;
+                color: #111;
+                background: #fff;
+            }
+
+            h2 {
+                margin-top: 32px;
+            }
+
+            .block {
+                margin: 12px 0 24px;
+                padding: 12px;
+                border: 1px solid #ddd;
+            }
+
+            .sans {
+                font-family: sans-serif;
+            }
+
+            .serif {
+                font-family: serif;
+            }
+
+            .mono {
+                font-family: monospace;
+            }
+
+            .title {
+                font-size: 13px;
+                color: #666;
+                margin-bottom: 8px;
+            }
+
+            p {
+                margin: 6px 0;
+            }
+        </style>
+    </head>
+
+    <body>
+        <h2>基础字体</h2>
+
+        <div class="block sans">
+            <div class="title">Sans-serif</div>
+            The quick brown fox jumps over the lazy dog. 0123456789 中文测试 字体渲染测试
+        </div>
+
+        <div class="block serif">
+            <div class="title">Serif</div>
+            The quick brown fox jumps over the lazy dog. 0123456789 中文测试 字体渲染测试
+        </div>
+
+        <div class="block mono">
+            <div class="title">Monospace</div>
+            The quick brown fox jumps over the lazy dog. 0123456789 中文测试 字体渲染测试
+            <br />
+            function test() { return "hello world"; }
+        </div>
+
+        <h2>引号问题</h2>
+
+        <div class="block sans">
+            <p lang="en-za">lang=en-us, rydesun’s blog</p>
+            <p lang="zh-cn">lang=zh-cn, 中文‘引号’问题</p>
+        </div>
+
+        <h2>CJK 异体字</h2>
+
+        <div class="block sans">
+            <p>遍角次亮采之门 默认</p>
+            <p lang="zh-cn">遍角次亮采之门 中文(大陆) lang=zh-cn</p>
+            <p lang="zh-tw">遍角次亮采之门 中文(台湾) lang=zh-tw</p>
+            <p lang="zh-hk">遍角次亮采之门 中文(香港) lang=zh-hk</p>
+            <p lang="ja">遍角次亮采之门 日文 lang=ja</p>
+            <p lang="ko">遍角次亮采之门 韩文 lang=ko</p>
+        </div>
+    </body>
+</html>
